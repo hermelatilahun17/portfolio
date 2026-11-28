@@ -1,17 +1,11 @@
 /*Portofolio Style Sheet - Hermela Tilahun*/
 /*....Base....*/ 
 /* Palette
-light mode
-   Primary ##B85C42 (blue, same as the logo)
-   Dark #292524 (text)
-   Accent hsla(20, 47%, 69%, 1);
-   Lighthsla #FAF7F2;
-dark mode
-   primary: #E18A6E;
-   dark: #F5F0EB;
-   accent: hsla(17, 30%, 62%, 1);
-   light: #171717;
-   */
+Primary #1f5fa8 (blue, same as the logo)
+Dark #22313f (text)
+Accent hsl(37, 91%, 55%) (orange)
+Light #f4f6f9 (page background)
+*/
    html {
 font-size: 16px; /* 1rem = 16px everywhere */
    }
@@ -19,12 +13,17 @@ font-size: 16px; /* 1rem = 16px everywhere */
 h2 { font-size: 1.8rem; } 
 h3 { font-size: 1.2rem; } 
    body {
-       background-color: #FAF7F2;
-       color: #292524; /* hex */
+      background-color: #f4f6f9;
+      color: #22313f;
        font-family: 'Space Grotesk', sans-serif;
        line-height: 1.6;   
        font-size: 1rem;
     }
+    /* ---------- Headings ---------- */
+    h1, h2, h3 {
+    line-height: 1.2;
+    font-weight: 600;
+    } 
        h1 {
        text-align: center;
        font-weight: 700;
@@ -33,10 +32,17 @@ h3 { font-size: 1.2rem; }
        h2 {
        text-transform: uppercase;
        letter-spacing: 2px;
-       font-weight: 600;
+       color: rgb(31, 95, 168);
       }
+      h3 {
+
+         color: hsl(212, 69%, 39%); /* the same blue in HSL */
+         }
+         mark {
+            background-color: rgba(245, 166, 35, 0.35);
+            }
        a {
-         color: hsla(17, 30%, 62%, 1);
+         color: #1f5fa8;
          text-decoration: none;
          }
          blockquote {
@@ -46,3 +52,44 @@ h3 { font-size: 1.2rem; }
          code, pre {
          font-family: 'Courier New', monospace;
          }
+
+         /* ---------- Components ---------- */
+         .tagline {
+         text-align: center;
+         font-size: 1.2rem;
+         color: #5a6b7d;
+         letter-spacing: 1px;
+         }     
+         .btn {
+            background-color: #1f5fa8;
+            color: white;
+            font-family: inherit; /* buttons do not inherit fonts by default */
+            font-size: 1rem;
+            border: none;
+            cursor: pointer;
+          }
+          .btn-secondary {
+            background-color: #5a6b7d;
+            }
+            .card {
+            background-color: white;
+            }
+            #contact {
+               background-color: #e8eef6;
+               }
+
+               /* descendant: every link inside the menu */
+nav a {
+font-weight: 600;
+text-transform: uppercase;
+font-size: 0.9rem;
+}
+.card > p {
+color: #5a6b7d;
+}
+h2 + p {
+font-size: 1.1rem;
+}
+legend ~ label {
+font-weight: 600;
+}

@@ -17,19 +17,19 @@
     <canvas id="logo" width="120" height="120">Hermela Tilahun logo</canvas>
     <h1>Hermela Tilahun</h1>
     <img src="images/Hermela_Tilahun_Photo.png" alt="Portrait of Hermela Tilahun" title="Hermela Tilahun" width="200" height="200">
-    <p>Software Engineer</p>
+    <p class="tagline">Software Engineer</p>
 
-    <button type="button"
+    <button type="button" class="btn"
     onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
     <dialog id="hireDialog">
     <h2>Available for internships</h2>
     <p>I am available for internships and freelance web projects from June 2027.</p>
     <p><a href="#contact">Send me a message</a> or <a href="files/cv.pdf"
     download>download my CV</a>.</p>
-    <button type="button"
+    <button type="button" class="btn"
     onclick="document.getElementById('hireDialog').close()">Close</button>
     </dialog>
-
+<nav>
     <p>
         <a href="#about">About</a> |
         <a href="#skills">Skills</a> |
@@ -37,7 +37,7 @@
         <a href="#education">Education</a> |
         <a href="#contact">Contact</a> |
         <a href="projects.html">All Projects</a>
-        </p>
+        </p></nav>
     </header>
     <main>
 <hr>
@@ -141,18 +141,25 @@ optimum="1">20%</meter>
 
 <section id="projects">
 <hr>
+
 <h2>Projects</h2>
+<article class="card">
 <h3>Simple Calculator</h3>
 <img src="images/project-calculator.png" alt="Screenshot of the calculator showing 12 + 30 = 42" width="400" height="250">
 <p>A calculator that adds, subtracts, multiplies and divides.</p>
+</article>
+
+<article class="card">
 <h3>Library Management System</h3>
 <img src="images/project-library.png" alt="library system with 4 choice">
 <p>A console program for borrowing and returning books.</p>
-<h3>Simple Notes</h3>
-<P>a simple html project for keeping notes and ideas</P>
-<h3>Simple Contact Form</h3>
-<p>planed to store your contacts so you never lose them </p>
+</article>
 
+<article class="card">
+<h3>Simple Contact Form</h3>
+<img src="images/Contact Manager Terminal Interface.png" alt="Screenshot of the contact form" width="400" height="250">
+<p>planed to store your contacts so you never lose them </p>
+</article>
 <h3>My First Program</h3>
 <p>The first thing I wrote in Python was <code>print("Hello, World!")</code>.
 Later I wrote this loop:</p>
@@ -160,7 +167,7 @@ Later I wrote this loop:</p>
 print("Hello", i)
 </code></pre>
 
-<!-- your turn -->
+
 The first thing I wrote in C++ was 
     <p><code>#include &lt;iostream&gt;</code> </p>
 <code>cout&lt;&lt;"Hello, World!" &lt;&lt; endl;</code>.
@@ -317,8 +324,8 @@ href="mailto:hermela.tilahun@example.com" alt="Email">
         <label for="copy">Send me a copy of this message</label>
 
     </fieldset>
-        <button type="submit">Send Message</button>
-<button type="reset">Clear</button>
+        <button type="submit" class="btn">Send Message</button>
+        <button type="reset" class="btn btn-secondary">Clear</button>
     </form>
 </main>
 
