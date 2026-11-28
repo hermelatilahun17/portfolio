@@ -1,10 +1,10 @@
 /*Portofolio Style Sheet - Hermela Tilahun*/
 /*....Base....*/ 
 /* Palette
-Primary #1f5fa8 (blue, same as the logo)
-Dark #22313f (text)
-Accent hsl(37, 91%, 55%) (orange)
-Light #f4f6f9 (page background)
+Primary #1a1a1a (near-black)
+Dark #1f1f1f (text)
+Accent #777777 (neutral gray)
+Light #f5f5f5 (page background)
 */
 /* ---------- Reset ---------- */
 * {
@@ -17,8 +17,8 @@ font-size: 16px; /* 1rem = 16px everywhere */
 h2 { font-size: 1.8rem; } 
 h3 { font-size: 1.2rem; } 
    body {
-      background-color: #f4f6f9;
-      color: #22313f;
+      background-color: #f5f5f5;
+      color: #1f1f1f;
        font-family: 'Space Grotesk', sans-serif;
        line-height: 1.6;   
        font-size: 1rem;
@@ -36,7 +36,7 @@ h3 { font-size: 1.2rem; }
     padding: 2rem 1rem;
     }
     footer {
-      background-color: #22313f;
+      background-color: #1f1f1f;
 color: rgba(255, 255, 255, 0.8);
     text-align: center;
     padding: 1.5rem 1rem;
@@ -50,7 +50,7 @@ color: rgba(255, 255, 255, 0.8);
     }
     header {
       background-image: url("../images/pattern.png"),
-      linear-gradient(135deg, #1f5fa8, #0b2d55);
+      linear-gradient(135deg, #1a1a1a, #2b2b2b);
       color: white;}
 
       header h1 {
@@ -68,8 +68,8 @@ color: rgba(255, 255, 255, 0.8);
          background-color: rgba(255, 255, 255, 0.15);
          }
          header .btn {
-         background-color: hsl(37, 91%, 55%);
-         color: #22313f;
+         background-color: #777777;
+         color: #1f1f1f;
          }
 
     header img {
@@ -90,17 +90,17 @@ color: rgba(255, 255, 255, 0.8);
        h2 {
        text-transform: uppercase;
        letter-spacing: 2px;
-       color: rgb(31, 95, 168);
+       color: rgb(31, 31, 31);
       }
       h3 {
 
-         color: hsl(212, 69%, 39%); /* the same blue in HSL */
+         color: #333333; /* neutral gray */
          }
          mark {
-            background-color: rgba(245, 166, 35, 0.35);
+            background-color: rgba(0, 0, 0, 0.08);
             }
        a {
-         color: #1f5fa8;
+         color: #1a1a1a;
          text-decoration: none;
          }
          blockquote {
@@ -112,18 +112,19 @@ color: rgba(255, 255, 255, 0.8);
          }
 
          dialog::backdrop {
-            background-color: rgba(11, 45, 85, 0.6);
+            background-color: rgba(0, 0, 0, 0.6);
             }
 
          /* ---------- Components ---------- */
          .tagline {
          text-align: center;
          font-size: 1.2rem;
-         color: #5a6b7d;
+         color: #666666;
          letter-spacing: 1px;
-         }     
+         } 
+             
          .btn {
-            background-color: #1f5fa8;
+            background-color: #1a1a1a;
             color: white;
             font-family: inherit; /* buttons do not inherit fonts by default */
             font-size: 1rem;
@@ -131,15 +132,16 @@ color: rgba(255, 255, 255, 0.8);
             cursor: pointer;
           }
           .btn-secondary {
-            background-color: #5a6b7d;
+            background-color: #666666;
             }
             .card {
             background-color: white;
             padding: 1rem 1.5rem;
             margin: 1rem 0;
-            border: 1px solid #d5dde8;
-            border-left: 6px solid hsl(37, 91%, 55%);
+            border: 1px solid #dddddd;
+            border-left: 6px solid #777777;
             }
+            
             .card img{
                display: block;
 max-width: 100%;
@@ -162,7 +164,7 @@ iframe {
    max-width: 100%; 
    }
             #contact {
-               background-color: #e8eef6;
+               background-color: #f0f0f0;
                }
 
                /* descendant: every link inside the menu */
@@ -173,10 +175,10 @@ font-size: 0.9rem;
    display: inline-block;
    padding: 0.5rem 1rem;
    margin: 0.25rem;
-   border: 2px solid #1f5fa8;
+   border: 2px solid #1a1a1a;
    }
 .card > p {
-color: #5a6b7d;
+color: #666666;
 }
 h2 + p {
 font-size: 1.1rem;
@@ -193,7 +195,7 @@ input[type="number"],
 input[type="date"],
 select,
 textarea {
-border: 2px solid #1f5fa8;
+border: 2px solid #1a1a1a;
 font-family: inherit;
 font-size: 1rem;
 padding: 0.4rem;
@@ -205,8 +207,8 @@ margin: 2rem 0;
 padding: 1.5rem;
 }
 aside {
-border-left: 6px solid hsl(37, 91%, 55%);
-background-image: radial-gradient(circle at top left, #fff3dc, white 70%);
+border-left: 6px solid #777777;
+background-image: radial-gradient(circle at top left, #f2f2f2, white 70%);
 }
 
 abbr[title] {
@@ -234,16 +236,16 @@ abbr[title] {
 
    h2::before {
       content: "//";
-      color: hsl(37, 91%, 55%); 
+      color: #777777; 
       }
       h2 + p::first-line {
       font-weight: 600;
       }
 /* ---------- Link states ---------- */
-      a:link { color: #1f5fa8; } 
-      a:visited { color: #6a3fa0; }
-      a:hover { color: hsl(37, 91%, 45%); text-decoration: underline; }
-      a:active { color: #b03a2e; } 
+      a:link { color: #1a1a1a; } 
+      a:visited { color: #555555; }
+      a:hover { color: #555555; text-decoration: underline; }
+      a:active { color: #000000; } 
 
       .btn {
          padding: 0.6rem 1.2rem;
@@ -251,22 +253,22 @@ abbr[title] {
       }
 
       .btn:hover {
-         background-color: #174a84; 
+         background-color: #2b2b2b; 
          }
          .btn-secondary:hover {
-         background-color: #445566;
+         background-color: #333333;
          }
          ol li:first-child {
          font-weight: 600;
          }
          tbody tr:nth-child(even) {
-         background-color: #eef2f7;
+         background-color: #f2f2f2;
          }
    
     fieldset {
             margin: 0 0 1rem;
             padding: 1rem;
-            border: 2px solid #d5dde8;
+            border: 2px solid #dddddd;
             }
 
   label[for^="lvl"] {
@@ -282,7 +284,7 @@ abbr[title] {
             }
             th,
             td {
-            border: 1px solid #c5d0de; /* like border=&quot;1&quot; */
+            border: 1px solid #cccccc; /* like border=&quot;1&quot; */
             padding: 0.5rem 0.75rem; /* like cellpadding */
             }
             caption {
@@ -302,4 +304,8 @@ url("../images/contact-bg.jpg");
 background-size: cover;
 background-position: center;
 background-attachment: fixed;
+}
+
+#hireBtn:hover{
+   background-color: #a1a0a0;
 }
