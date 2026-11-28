@@ -1,4 +1,48 @@
 /*Portofolio Style Sheet - Hermela Tilahun*/
 /*....Base....*/ 
-
-  
+/* Palette
+light mode
+   Primary ##B85C42 (blue, same as the logo)
+   Dark #292524 (text)
+   Accent hsla(20, 47%, 69%, 1);
+   Lighthsla #FAF7F2;
+dark mode
+   primary: #E18A6E;
+   dark: #F5F0EB;
+   accent: hsla(17, 30%, 62%, 1);
+   light: #171717;
+   */
+   html {
+font-size: 16px; /* 1rem = 16px everywhere */
+   }
+   h1 { font-size: 2.5rem; } 
+h2 { font-size: 1.8rem; } 
+h3 { font-size: 1.2rem; } 
+   body {
+       background-color: #FAF7F2;
+       color: #292524; /* hex */
+       font-family: 'Space Grotesk', sans-serif;
+       line-height: 1.6;   
+       font-size: 1rem;
+    }
+       h1 {
+       text-align: center;
+       font-weight: 700;
+       text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+      }
+       h2 {
+       text-transform: uppercase;
+       letter-spacing: 2px;
+       font-weight: 600;
+      }
+       a {
+         color: hsla(17, 30%, 62%, 1);
+         text-decoration: none;
+         }
+         blockquote {
+         font-size: 1.2em;
+         font-style: italic;
+         }
+         code, pre {
+         font-family: 'Courier New', monospace;
+         }
