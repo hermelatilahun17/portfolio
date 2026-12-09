@@ -140,8 +140,13 @@ color: rgba(255, 255, 255, 0.8);
             margin: 1rem 0;
             border: 1px solid #dddddd;
             border-left: 6px solid #777777;
-            }
+            overflow: auto;}
             
+            .card h3,
+            .card details {
+            clear: both; 
+            }
+
             .card img{
                display: block;
 max-width: 100%;
@@ -309,3 +314,23 @@ background-attachment: fixed;
 #hireBtn:hover{
    background-color: #a1a0a0;
 }
+
+/*Chapter 3 part II*/
+.screenshot {
+   float: left;
+   margin: 0 1.5rem 1rem 1rem;
+   width: 45%;
+}
+
+pre {
+   background-color: #22313f;
+   color: #e4e9f0;
+   padding: 1rem;
+   overflow: auto;
+   }
+
+audio {
+   float: right;
+   margin: -3.5rem 0 0 0;
+   width:50%;
+   }
