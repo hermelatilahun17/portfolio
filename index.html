@@ -6,7 +6,6 @@
     <meta name="description" content="Hermela Tilahun's personal portfolio showcasing projects and skills.">
     <meta name="keywords" content="Hermela Tilahun, portfolio, software engineering, projects, web developer, programming">
     <meta name="author" content="Hermela Tilahun">
-   <header>
         <title>Hermela Tilahun</title>
     <link rel="icon" type="image/png" href="images/favicon.png">
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
@@ -14,9 +13,11 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <header id="top">
     <canvas id="logo" width="120" height="120">Hermela Tilahun logo</canvas>
-    <h1>Hermela Tilahun</h1>
     <img src="images/Hermela_Tilahun_Photo.png" alt="Portrait of Hermela Tilahun" title="Hermela Tilahun" width="200" height="200">
+    <div class="hero-text">
+    <h1>Hermela Tilahun</h1>
     <p class="tagline">Software Engineer</p>
 
     <button type="button" class="btn" id="hireBtn"
@@ -29,16 +30,17 @@
     <button type="button" class="btn"
     onclick="document.getElementById('hireDialog').close()">Close</button>
     </dialog>
-<nav>
-    <p>
-        <a href="#about">About</a> 
-        <a href="#skills">Skills</a> 
-        <a href="#projects">Projects</a> 
-        <a href="#education">Education</a> 
-        <a href="#contact">Contact</a> 
-        <a href="projects.html">All Projects</a>
-        </p></nav>
+    </div>
     </header>
+    <nav>
+        <p>
+            <a href="#about">About</a> 
+            <a href="#skills">Skills</a> 
+            <a href="#projects">Projects</a> 
+            <a href="#education">Education</a> 
+            <a href="#contact">Contact</a> 
+            <a href="projects.html">All Projects</a>
+            </p></nav>
     <main>
 <hr>
 <section id="about">
@@ -156,7 +158,7 @@ optimum="1">20%</meter>
 </article>
 
 <article class="card">
-<h3>Simple Contact Form</h3>
+<h3>Simple Contact Form<span class="badge">New</span></h3>
 <img src="images/Contact Manager Terminal Interface.png" alt="Screenshot of the contact form" width="400" height="250">
 <p>planed to store your contacts so you never lose them </p>
 </article>
@@ -338,7 +340,6 @@ href="mailto:hermela.tilahun@example.com" alt="Email">
 
 
 <script>
-    // Draw the logo
     const logoCanvas = document.getElementById("logo");
     const logoCtx = logoCanvas.getContext("2d");
   
@@ -387,6 +388,8 @@ href="mailto:hermela.tilahun@example.com" alt="Email">
       chartCtx.fillText(skill.name, x + barWidth / 2, chartBottom + 8);
     });
   </script>
+
+<a href="#top" class="back-to-top">↑ Top</a>
 
 </body>
 </html>
