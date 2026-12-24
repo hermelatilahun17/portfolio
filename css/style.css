@@ -495,3 +495,100 @@ footer {
          column-gap: 2rem;
          row-gap: 1rem;
          }
+/* ---------- Lab 26: Responsive design ---------- */
+img,
+canvas,
+video {
+  max-width: 100%;
+  height: auto;
+}
+fieldset {
+  min-width: 0;
+}
+select,
+textarea,
+input[type="file"] {
+  max-width: 100%;
+}
+.table-wrap {
+  overflow-x: auto;
+}
+code {
+  overflow-wrap: anywhere;
+}
+.contact-links p {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 900px) {
+  .project-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+  }
+  .hero-text,
+  .hero-text h1,
+  .hero-text .tagline {
+    text-align: center;
+  }
+  h1 {
+    font-size: 2rem;
+  }
+  .project-grid,
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+  .screenshot,
+  audio {
+    float: none;
+    width: 100%;
+    margin: 0 0 1rem;
+  }
+  section,
+  aside {
+    padding: 1rem;
+  }
+  nav a {
+    padding: 0.3rem 0.6rem;
+    font-size: 0.8rem;
+  }
+  footer {
+    flex-direction: column;
+  }
+}
+
+@media (pointer: coarse) {
+  .btn,
+  nav a {
+    min-height: 44px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --primary: #e0e0e0;
+    --primary-hover: #bdbdbd;
+    --on-primary: #121212;
+    --text: #e8e8e8;
+    --muted: #b0b0b0;
+    --bg: #121212;
+    --surface: #1e1e1e;
+    --section-bg: #181818;
+    --stripe: #262626;
+    --border: #3a3a3a;
+    --highlight: rgba(255, 255, 255, 0.15);
+    --overlay: rgba(18, 18, 18, 0.9);
+    --glow: #2a2a2a;
+  }
+  mark {
+    color: var(--text);
+  }
+  #skillsChart {
+    background-color: var(--on-dark); /* keeps the chart labels readable */
+  }
+}
